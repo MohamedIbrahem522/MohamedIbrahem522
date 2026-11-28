@@ -37,7 +37,7 @@ I build web applications end to end, from REST APIs and admin dashboards to live
 
 ### 🛍️ Shop From Dubai
 Live Arabic (RTL) e-commerce store built for a freelance client: admin dashboard, product and category management, reviews, and Cloudinary image uploads.
-[Backend repo](https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend) · [Frontend repo](https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend)
+[Backend repo](https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend) · [Frontend repo](https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend) · [Live store](https://shop-from-dubai-frontend.pages.dev/)
 
 <div align="center">
 
