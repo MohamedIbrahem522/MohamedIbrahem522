@@ -16,7 +16,7 @@ I build web applications end to end: REST APIs, admin dashboards, live storefron
 
 ## Projects
 
-Live apps first, code second. Each one below is running right now: the title goes to the app, the links go to the code.
+Live apps first, code second: the title goes to the live app or demo, the links go to the code.
 
 ### [Shop From Dubai](https://shop-from-dubai-frontend.pages.dev/)
 
@@ -30,7 +30,7 @@ Arabic (RTL) e-commerce store built for a freelance client: catalogue, cart, rev
 
 ### [Book Store](https://mohamedibrahem522.github.io/Book-Store/)
 
-Arabic and English bookshop in plain HTML, CSS and JavaScript: 26 books in six categories, search and filters, a cart, and a dark theme by default.
+Arabic and English bookshop demo in plain HTML, CSS and JavaScript: 26 books in six categories, search and filters, a cart, and a dark theme by default.
 
 `HTML` `CSS` `JavaScript` `localStorage`
 
